@@ -35,6 +35,12 @@ body:
       placeholder: Windows 11, Streamable HTTP or STDIO
     validations:
       required: true
+  - type: input
+    id: mcp-client
+    attributes:
+      label: MCP client and transport
+      description: Optional. The client you use, with its version, and whether it connects over Streamable HTTP or STDIO.
+      placeholder: Client name and version, Streamable HTTP or STDIO
   - type: textarea
     id: summary
     attributes:
@@ -52,6 +58,22 @@ body:
         3.
     validations:
       required: true
+  - type: input
+    id: tool-name
+    attributes:
+      label: Exact tool name
+      description: Optional. The tool involved, if you know it.
+      placeholder: actors.spawn
+  - type: dropdown
+    id: possibly-applied
+    attributes:
+      label: Did a failed call report possibly_applied?
+      description: Optional. Choose the option that matches the response of the failed call.
+      options:
+        - No failed call
+        - possibly_applied was true
+        - possibly_applied was false or absent
+        - Not sure
   - type: textarea
     id: expected
     attributes:
@@ -70,6 +92,12 @@ body:
       label: Redacted log excerpt
       description: Optional. Keep it short and remove secrets, private paths, prompts, and project details.
       render: text
+  - type: input
+    id: bundle-id
+    attributes:
+      label: Support bundle id
+      description: Optional. The bundle_id returned by diagnostics.export_support_bundle, only if you reviewed that bundle. Do not attach a bundle you have not reviewed.
+      placeholder: bundle_id
   - type: checkboxes
     id: checks
     attributes:
