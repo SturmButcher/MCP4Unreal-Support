@@ -35,6 +35,8 @@ En Unreal Editor, la acción **Abrir incidencia en GitHub** (en Preferencias del
 - El nombre exacto de la herramienta, si lo conoces.
 - Pasos de reproducción claros, el resultado esperado y el resultado real.
 - Si una llamada fallida indicó `possibly_applied`.
+- El código y el mensaje de error de la respuesta de la herramienta, y los parámetros de la solicitud que enviaste (quita antes los tokens, las rutas privadas y los nombres privados).
+- Si la respuesta incluía `truncated` o un rechazo.
 - Un extracto breve del registro, con los datos sensibles omitidos, solo cuando sea relevante.
 - Opcional: un paquete de soporte local saneado. En tu cliente MCP, ejecuta `diagnostics.preview_support_bundle` y revisa el resultado; después ejecuta `diagnostics.export_support_bundle`. El archivo ZIP se escribe en `Saved/MCP4Unreal/SupportBundles`, dentro de tu proyecto. Si adjuntas un paquete revisado, indica su `bundle_id`.
 

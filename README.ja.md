@@ -35,6 +35,8 @@ Unreal Editor では、**Open GitHub Issue** アクション（Editor Preference
 - 分かる場合は正確なツール名。
 - 明確な再現手順、期待した結果、実際の結果。
 - 失敗した呼び出しが `possibly_applied` を報告したかどうか。
+- ツールの応答に含まれるエラーコードとメッセージ、および送信したリクエストのパラメーター(事前にトークン、非公開のパス、非公開の名前を削除してください)。
+- 応答に `truncated` または拒否が含まれていたかどうか。
 - 必要な場合のみ、機密情報を除いた短いログ。
 - 任意：サニタイズ済みのローカルサポートバンドル。MCP クライアントで `diagnostics.preview_support_bundle` を実行して結果を確認し、その後 `diagnostics.export_support_bundle` を実行してください。zip はプロジェクトの `Saved/MCP4Unreal/SupportBundles` に書き出されます。確認済みのバンドルを添付する場合は、その `bundle_id` を記載してください。
 

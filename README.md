@@ -35,6 +35,8 @@ In Unreal Editor, the **Open GitHub Issue** action (in Editor Preferences under 
 - The exact tool name, when you know it.
 - Clear reproduction steps, expected behavior, and actual behavior.
 - Whether a failed call reported `possibly_applied`.
+- The error code and message from the tool answer, and the request parameters you sent (remove tokens, private paths, and private names first).
+- Whether the answer carried `truncated` or a refusal.
 - A short, redacted log excerpt only when it is relevant.
 - Optional: a sanitized local support bundle. In your MCP client, run `diagnostics.preview_support_bundle` and review the result, then run `diagnostics.export_support_bundle`. The zip is written to `Saved/MCP4Unreal/SupportBundles` in your project. If you attach a reviewed bundle, give its `bundle_id`.
 

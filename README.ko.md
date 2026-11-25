@@ -35,6 +35,8 @@ Unreal Editor에서 **Open GitHub Issue** 작업(Editor Preferences의 MCP4Unrea
 - 알고 있다면 정확한 도구 이름.
 - 명확한 재현 단계, 예상 결과, 실제 결과.
 - 실패한 호출이 `possibly_applied`를 보고했는지 여부.
+- 도구 응답의 오류 코드와 메시지, 그리고 보낸 요청 매개변수(먼저 토큰, 비공개 경로, 비공개 이름을 제거하세요).
+- 응답에 `truncated` 또는 거부가 포함되었는지 여부.
 - 필요한 경우에만 민감한 정보를 제거한 짧은 로그.
 - 선택 사항: 정리된 로컬 지원 번들. MCP 클라이언트에서 `diagnostics.preview_support_bundle`을 실행해 결과를 검토한 다음 `diagnostics.export_support_bundle`을 실행하세요. zip은 프로젝트의 `Saved/MCP4Unreal/SupportBundles`에 저장됩니다. 검토한 번들을 첨부한다면 그 `bundle_id`를 적어 주세요.
 

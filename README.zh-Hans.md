@@ -35,6 +35,8 @@
 - 如果知道，请提供确切的工具名称。
 - 清晰的复现步骤、预期结果和实际结果。
 - 失败的调用是否报告了 `possibly_applied`。
+- 工具响应中的错误代码和消息,以及你发送的请求参数(请先删除令牌、私有路径和私有名称)。
+- 响应中是否带有 `truncated` 或拒绝。
 - 仅在必要时附上已删除敏感信息的简短日志片段。
 - 可选：经过清理的本地支持包。在您的 MCP 客户端中运行 `diagnostics.preview_support_bundle` 并检查结果，然后运行 `diagnostics.export_support_bundle`。zip 文件会写入项目中的 `Saved/MCP4Unreal/SupportBundles`。如果您附上已审查的支持包，请给出其 `bundle_id`。
 

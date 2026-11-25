@@ -35,6 +35,8 @@ Im Unreal Editor öffnet die Aktion **GitHub-Issue öffnen** (in den Editor-Eins
 - Der genaue Tool-Name, falls bekannt.
 - Klare Reproduktionsschritte sowie erwartetes und tatsächliches Verhalten.
 - Ob ein fehlgeschlagener Aufruf `possibly_applied` gemeldet hat.
+- Den Fehlercode und die Fehlermeldung aus der Antwort des Tools sowie die gesendeten Anfrageparameter (entferne vorher Tokens, private Pfade und private Namen).
+- Ob die Antwort `truncated` oder eine Ablehnung enthielt.
 - Nur bei Bedarf ein kurzer, bereinigter Log-Auszug.
 - Optional: ein bereinigtes lokales Supportpaket. Führe in deinem MCP-Client `diagnostics.preview_support_bundle` aus und prüfe das Ergebnis, führe dann `diagnostics.export_support_bundle` aus. Die ZIP-Datei wird in `Saved/MCP4Unreal/SupportBundles` in deinem Projekt abgelegt. Wenn du ein geprüftes Supportpaket anhängst, nenne dessen `bundle_id`.
 

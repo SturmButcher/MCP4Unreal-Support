@@ -35,6 +35,8 @@ In Unreal Editor, l’azione **Apri issue GitHub** (nelle Preferenze dell’edit
 - Il nome esatto dello strumento, se lo conosci.
 - Passaggi di riproduzione chiari, il comportamento previsto e quello effettivo.
 - Se una chiamata non riuscita ha segnalato `possibly_applied`.
+- Il codice e il messaggio di errore della risposta dello strumento, e i parametri della richiesta inviata (rimuovi prima token, percorsi privati e nomi privati).
+- Se la risposta conteneva `truncated` o un rifiuto.
 - Un breve estratto di log con i dati sensibili oscurati, solo quando è pertinente.
 - Facoltativo: un pacchetto di supporto locale sanificato. Nel tuo client MCP esegui `diagnostics.preview_support_bundle` e controlla il risultato, poi esegui `diagnostics.export_support_bundle`. Lo zip viene scritto in `Saved/MCP4Unreal/SupportBundles` nel tuo progetto. Se allegi un pacchetto controllato, indicane il `bundle_id`.
 

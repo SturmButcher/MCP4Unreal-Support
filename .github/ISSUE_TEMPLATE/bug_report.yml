@@ -49,6 +49,13 @@ body:
     validations:
       required: true
   - type: textarea
+    id: intent
+    attributes:
+      label: What were you trying to do?
+      description: The goal behind the call, in a sentence or two (for example, the scene or asset change you wanted).
+    validations:
+      required: true
+  - type: textarea
     id: steps
     attributes:
       label: Reproduction steps
@@ -73,6 +80,29 @@ body:
         - No failed call
         - possibly_applied was true
         - possibly_applied was false or absent
+        - Not sure
+  - type: textarea
+    id: error-answer
+    attributes:
+      label: Error code and message from the tool answer
+      description: Optional. Copy the error code and message exactly as the tool answer reported them. Remove tokens, private paths, and private names first.
+      render: text
+  - type: textarea
+    id: request-parameters
+    attributes:
+      label: Request parameters
+      description: Optional. The arguments you sent to the tool. Remove tokens, private paths, prompts, and private names first.
+      render: json
+  - type: dropdown
+    id: answer-flags
+    attributes:
+      label: Did the answer carry truncated or a refusal?
+      description: Optional. Choose the option that matches the answer you received.
+      options:
+        - Neither
+        - The answer had truncated set to true
+        - The tool refused the request
+        - Both
         - Not sure
   - type: textarea
     id: expected

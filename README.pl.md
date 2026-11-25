@@ -35,6 +35,8 @@ W Unreal Editor akcja **Otwórz zgłoszenie w GitHub** (w Preferencjach edytora 
 - Dokładna nazwa narzędzia, jeśli ją znasz.
 - Jasne kroki odtworzenia problemu oraz oczekiwany i rzeczywisty rezultat.
 - Informacja, czy nieudane wywołanie zgłosiło `possibly_applied`.
+- Kod i komunikat błędu z odpowiedzi narzędzia oraz parametry wysłanego żądania (najpierw usuń tokeny, prywatne ścieżki i prywatne nazwy).
+- Czy odpowiedź zawierała `truncated` lub odmowę.
 - Tylko jeśli jest potrzebny, krótki, zanonimizowany fragment dziennika.
 - Opcjonalnie: zanonimizowany lokalny pakiet pomocy. W swoim kliencie MCP uruchom `diagnostics.preview_support_bundle` i przejrzyj wynik, a następnie uruchom `diagnostics.export_support_bundle`. Plik zip zostanie zapisany w `Saved/MCP4Unreal/SupportBundles` w Twoim projekcie. Jeśli dołączasz przejrzany pakiet, podaj jego `bundle_id`.
 

@@ -35,6 +35,8 @@ Unreal Editor’da **GitHub sorununu aç** eylemi (Düzenleyici Tercihleri için
 - Biliyorsanız aracın tam adı.
 - Açık yeniden üretme adımları, beklenen sonuç ve gerçekleşen sonuç.
 - Başarısız bir çağrının `possibly_applied` bildirip bildirmediği.
+- Araç yanıtındaki hata kodu ve hata iletisi ile gönderdiğiniz istek parametreleri (önce belirteçleri, özel yolları ve özel adları kaldırın).
+- Yanıtın `truncated` veya bir ret içerip içermediği.
 - Yalnızca gerektiğinde kısa ve hassas bilgilerden arındırılmış bir günlük bölümü.
 - İsteğe bağlı: temizlenmiş yerel bir destek paketi. MCP istemcinizde `diagnostics.preview_support_bundle` komutunu çalıştırıp sonucu inceleyin, ardından `diagnostics.export_support_bundle` komutunu çalıştırın. Zip dosyası projenizdeki `Saved/MCP4Unreal/SupportBundles` klasörüne yazılır. İncelediğiniz bir paketi eklerseniz `bundle_id` değerini belirtin.
 

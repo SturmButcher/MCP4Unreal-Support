@@ -35,6 +35,8 @@ Dans Unreal Editor, l'action **Ouvrir une issue GitHub** (dans les Préférences
 - Le nom exact de l'outil, si vous le connaissez.
 - Des étapes de reproduction claires, le résultat attendu et le résultat observé.
 - Si un appel en échec a signalé `possibly_applied`.
+- Le code d'erreur et le message de la réponse de l'outil, ainsi que les paramètres de la requête envoyée (retirez d'abord les jetons, les chemins privés et les noms privés).
+- Si la réponse contenait `truncated` ou un refus.
 - Un court extrait de journal expurgé, seulement s’il est pertinent.
 - Facultatif : un paquet de support local nettoyé. Dans votre client MCP, exécutez `diagnostics.preview_support_bundle` et vérifiez le résultat, puis exécutez `diagnostics.export_support_bundle`. Le zip est écrit dans `Saved/MCP4Unreal/SupportBundles` dans votre projet. Si vous joignez un paquet vérifié, indiquez son `bundle_id`.
 

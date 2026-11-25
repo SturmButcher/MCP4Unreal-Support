@@ -35,6 +35,8 @@ No Unreal Editor, a ação **Abrir chamado no GitHub** (nas Preferências do edi
 - O nome exato da ferramenta, se você souber.
 - Passos de reprodução claros, o resultado esperado e o resultado real.
 - Se uma chamada com falha informou `possibly_applied`.
+- O código e a mensagem de erro da resposta da ferramenta, e os parâmetros da solicitação enviada (remova antes tokens, caminhos privados e nomes privados).
+- Se a resposta trouxe `truncated` ou uma recusa.
 - Somente quando for relevante, um trecho curto do log, com dados sensíveis removidos.
 - Opcional: um pacote de suporte local sanitizado. No seu cliente MCP, execute `diagnostics.preview_support_bundle` e revise o resultado; depois execute `diagnostics.export_support_bundle`. O zip é gravado em `Saved/MCP4Unreal/SupportBundles`, dentro do seu projeto. Se você anexar um pacote revisado, informe o `bundle_id` dele.
 
