@@ -4,7 +4,7 @@ To oficjalne publiczne repozytorium pomocy dla MCP4Unreal.
 
 **Języki:** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-Obsługiwane: MCP4Unreal 1.0.0 dla Unreal Engine 5.8 w systemie Windows x64, tylko edytor. Inne wersje silnika, inne platformy i spakowane gry nie są obsługiwane.
+Obsługiwane: MCP4Unreal 1.0.1 dla Unreal Engine 5.8 w systemie Windows x64, tylko edytor. Inne wersje silnika, inne platformy i spakowane gry nie są obsługiwane.
 
 ## Dokumentacja
 
@@ -14,7 +14,7 @@ To repozytorium nie zawiera przewodników. Dokumentacja jest dołączona do wtyc
 - `QUICK_START.md`: pierwsze wywołania: kontrola stanu, wyświetlanie listy narzędzi i aktorów, podgląd zmiany oraz uruchomienie przykładowego przepływu pracy.
 - `CLIENT_SETUP.md`: łączenie klienta MCP przez Streamable HTTP lub STDIO, token uwierzytelniania, szablony klientów, weryfikacja i typowe błędy połączenia.
 - `COMPATIBILITY.md`: obsługiwany silnik i platforma, objęte transporty i klienci oraz uwagi o modułach opcjonalnych.
-- `LIMITATIONS.md`: czego wersja 1.0.0 nie obejmuje oraz zakres każdego obszaru narzędzi.
+- `LIMITATIONS.md`: czego wersja 1.0.1 nie obejmuje oraz zakres każdego obszaru narzędzi.
 - `SECURITY.md`: przewodnik bezpieczeństwa wtyczki: token uwierzytelniania, domyślne ograniczenie do loopback, limity żądań, wykonywanie kodu Python, bramki potwierdzeń i prywatność raportów pomocy.
 - `TROUBLESHOOTING.md`: typowe objawy wraz z przyczynami i rozwiązaniami oraz sposób eksportu pakietu pomocy.
 - `EXAMPLES.md`: omówione przykłady wykorzystujące narzędzia dostarczane z wtyczką.
@@ -38,7 +38,7 @@ W Unreal Editor akcja **Otwórz zgłoszenie w GitHub** (w Preferencjach edytora 
 - Kod i komunikat błędu z odpowiedzi narzędzia oraz parametry wysłanego żądania (najpierw usuń tokeny, prywatne ścieżki i prywatne nazwy).
 - Czy odpowiedź zawierała `truncated` lub odmowę.
 - Tylko jeśli jest potrzebny, krótki, zanonimizowany fragment dziennika.
-- Opcjonalnie: zanonimizowany lokalny pakiet pomocy. W swoim kliencie MCP uruchom `diagnostics.preview_support_bundle` i przejrzyj wynik, a następnie uruchom `diagnostics.export_support_bundle`. Plik zip zostanie zapisany w `Saved/MCP4Unreal/SupportBundles` w Twoim projekcie. Jeśli dołączasz przejrzany pakiet, podaj jego `bundle_id`.
+- Opcjonalnie: zanonimizowany lokalny pakiet pomocy. W swoim kliencie MCP uruchom `diagnostics.preview_support_bundle` i przejrzyj wynik, a następnie uruchom `diagnostics.export_support_bundle {"confirm_mutation": true}`. Plik zip zostanie zapisany w `Saved/MCP4Unreal/SupportBundles` w Twoim projekcie. Jeśli dołączasz przejrzany pakiet, podaj jego `bundle_id`.
 
 ## Ochrona danych
 

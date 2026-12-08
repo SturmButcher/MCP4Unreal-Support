@@ -4,7 +4,7 @@ Official public support repository for MCP4Unreal.
 
 **Languages:** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-Supported: MCP4Unreal 1.0.0 for Unreal Engine 5.8 on Windows x64, editor only. Other engine versions, other platforms, and packaged games are not supported.
+Supported: MCP4Unreal 1.0.1 for Unreal Engine 5.8 on Windows x64, editor only. Other engine versions, other platforms, and packaged games are not supported.
 
 ## Documentation
 
@@ -14,7 +14,7 @@ This repository does not host the guides. The documentation comes inside the plu
 - `QUICK_START.md`: your first calls: a health check, listing tools and actors, previewing a change, and running a demo workflow.
 - `CLIENT_SETUP.md`: connecting an MCP client over Streamable HTTP or STDIO, the auth token, client templates, verification, and common connection failures.
 - `COMPATIBILITY.md`: the supported engine and platform, the transports and clients that are covered, and notes on optional modules.
-- `LIMITATIONS.md`: what the 1.0.0 release does not cover, and the scope of each tool area.
+- `LIMITATIONS.md`: what the 1.0.1 release does not cover, and the scope of each tool area.
 - `SECURITY.md`: the plugin's security guide: the auth token, the loopback-only default, rate limits, Python execution, confirmation gates, and support-report privacy.
 - `TROUBLESHOOTING.md`: common symptoms mapped to causes and fixes, and how to export a support bundle.
 - `EXAMPLES.md`: worked examples that use the tools shipped with the plugin.
@@ -38,7 +38,7 @@ In Unreal Editor, the **Open GitHub Issue** action (in Editor Preferences under 
 - The error code and message from the tool answer, and the request parameters you sent (remove tokens, private paths, and private names first).
 - Whether the answer carried `truncated` or a refusal.
 - A short, redacted log excerpt only when it is relevant.
-- Optional: a sanitized local support bundle. In your MCP client, run `diagnostics.preview_support_bundle` and review the result, then run `diagnostics.export_support_bundle`. The zip is written to `Saved/MCP4Unreal/SupportBundles` in your project. If you attach a reviewed bundle, give its `bundle_id`.
+- Optional: a sanitized local support bundle. In your MCP client, run `diagnostics.preview_support_bundle` and review the result, then run `diagnostics.export_support_bundle {"confirm_mutation": true}`. The zip is written to `Saved/MCP4Unreal/SupportBundles` in your project. If you attach a reviewed bundle, give its `bundle_id`.
 
 ## Protect your data
 

@@ -4,7 +4,7 @@ Bu, MCP4Unreal için resmi herkese açık destek deposudur.
 
 **Diller:** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-Desteklenen: Windows x64 üzerinde Unreal Engine 5.8 için MCP4Unreal 1.0.0, yalnızca düzenleyici. Diğer motor sürümleri, diğer platformlar ve paketlenmiş oyunlar desteklenmez.
+Desteklenen: Windows x64 üzerinde Unreal Engine 5.8 için MCP4Unreal 1.0.1, yalnızca düzenleyici. Diğer motor sürümleri, diğer platformlar ve paketlenmiş oyunlar desteklenmez.
 
 ## Belgeler
 
@@ -14,7 +14,7 @@ Bu depo kılavuzları barındırmaz. Belgeler eklentinin içinde, `Docs` klasör
 - `QUICK_START.md`: ilk çağrılarınız: sağlık denetimi, araçları ve aktörleri listeleme, bir değişikliği önizleme ve bir demo iş akışını çalıştırma.
 - `CLIENT_SETUP.md`: bir MCP istemcisini Streamable HTTP veya STDIO ile bağlama, kimlik doğrulama belirteci, istemci şablonları, doğrulama ve yaygın bağlantı hataları.
 - `COMPATIBILITY.md`: desteklenen motor ve platform, kapsanan aktarımlar ve istemciler ile isteğe bağlı modüllere ilişkin notlar.
-- `LIMITATIONS.md`: 1.0.0 sürümünün neleri kapsamadığı ve her araç alanının kapsamı.
+- `LIMITATIONS.md`: 1.0.1 sürümünün neleri kapsamadığı ve her araç alanının kapsamı.
 - `SECURITY.md`: eklentinin güvenlik kılavuzu: kimlik doğrulama belirteci, yalnızca loopback varsayılanı, hız sınırları, Python çalıştırma, onay kapıları ve destek raporlarının gizliliği.
 - `TROUBLESHOOTING.md`: yaygın belirtiler, nedenleri ve çözümleri ile bir destek paketinin nasıl dışa aktarılacağı.
 - `EXAMPLES.md`: eklentiyle birlikte gelen araçları kullanan ayrıntılı örnekler.
@@ -38,7 +38,7 @@ Unreal Editor’da **GitHub sorununu aç** eylemi (Düzenleyici Tercihleri için
 - Araç yanıtındaki hata kodu ve hata iletisi ile gönderdiğiniz istek parametreleri (önce belirteçleri, özel yolları ve özel adları kaldırın).
 - Yanıtın `truncated` veya bir ret içerip içermediği.
 - Yalnızca gerektiğinde kısa ve hassas bilgilerden arındırılmış bir günlük bölümü.
-- İsteğe bağlı: temizlenmiş yerel bir destek paketi. MCP istemcinizde `diagnostics.preview_support_bundle` komutunu çalıştırıp sonucu inceleyin, ardından `diagnostics.export_support_bundle` komutunu çalıştırın. Zip dosyası projenizdeki `Saved/MCP4Unreal/SupportBundles` klasörüne yazılır. İncelediğiniz bir paketi eklerseniz `bundle_id` değerini belirtin.
+- İsteğe bağlı: temizlenmiş yerel bir destek paketi. MCP istemcinizde `diagnostics.preview_support_bundle` komutunu çalıştırıp sonucu inceleyin, ardından `diagnostics.export_support_bundle {"confirm_mutation": true}` komutunu çalıştırın. Zip dosyası projenizdeki `Saved/MCP4Unreal/SupportBundles` klasörüne yazılır. İncelediğiniz bir paketi eklerseniz `bundle_id` değerini belirtin.
 
 ## Verilerinizi koruyun
 

@@ -4,7 +4,7 @@
 
 **اللغات:** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-المدعوم: MCP4Unreal 1.0.0 لـ Unreal Engine 5.8 على Windows x64، للمحرر فقط. إصدارات المحرك الأخرى والمنصات الأخرى والألعاب المعبأة غير مدعومة.
+المدعوم: MCP4Unreal 1.0.1 لـ Unreal Engine 5.8 على Windows x64، للمحرر فقط. إصدارات المحرك الأخرى والمنصات الأخرى والألعاب المعبأة غير مدعومة.
 
 ## التوثيق
 
@@ -14,7 +14,7 @@
 - `QUICK_START.md`: أولى استدعاءاتك: فحص الحالة، وعرض قائمة الأدوات والممثلين (actors)، ومعاينة تغيير، وتشغيل سير عمل تجريبي.
 - `CLIENT_SETUP.md`: ربط عميل MCP عبر Streamable HTTP أو STDIO، ورمز المصادقة، وقوالب العملاء، والتحقق، وأخطاء الاتصال الشائعة.
 - `COMPATIBILITY.md`: المحرك والمنصة المدعومان، وطرق النقل والعملاء المشمولون، وملاحظات عن الوحدات الاختيارية.
-- `LIMITATIONS.md`: ما لا يشمله الإصدار 1.0.0، ونطاق كل مجال من مجالات الأدوات.
+- `LIMITATIONS.md`: ما لا يشمله الإصدار 1.0.1، ونطاق كل مجال من مجالات الأدوات.
 - `SECURITY.md`: دليل أمان الإضافة: رمز المصادقة، والإعداد الافتراضي المقتصر على loopback، وحدود المعدل، وتنفيذ Python، وبوابات التأكيد، وخصوصية تقارير الدعم.
 - `TROUBLESHOOTING.md`: الأعراض الشائعة مع أسبابها وحلولها، وكيفية تصدير حزمة دعم.
 - `EXAMPLES.md`: أمثلة تطبيقية تستخدم الأدوات المرفقة مع الإضافة.
@@ -38,7 +38,7 @@
 - رمز الخطأ ورسالته من استجابة الأداة، ومعاملات الطلب التي أرسلتها (أزل أولًا الرموز المميزة والمسارات الخاصة والأسماء الخاصة).
 - هل تضمنت الاستجابة `truncated` أو رفضًا.
 - مقتطف سجل قصير ومنقح، فقط عند الحاجة.
-- اختياري: حزمة دعم محلية منقحة. في عميل MCP الخاص بك، شغّل `diagnostics.preview_support_bundle` وراجع النتيجة، ثم شغّل `diagnostics.export_support_bundle`. يُكتب ملف zip في `Saved/MCP4Unreal/SupportBundles` داخل مشروعك. إذا أرفقت حزمة راجعتها، فاذكر قيمة `bundle_id` الخاصة بها.
+- اختياري: حزمة دعم محلية منقحة. في عميل MCP الخاص بك، شغّل `diagnostics.preview_support_bundle` وراجع النتيجة، ثم شغّل `diagnostics.export_support_bundle {"confirm_mutation": true}`. يُكتب ملف zip في `Saved/MCP4Unreal/SupportBundles` داخل مشروعك. إذا أرفقت حزمة راجعتها، فاذكر قيمة `bundle_id` الخاصة بها.
 
 ## حماية البيانات
 

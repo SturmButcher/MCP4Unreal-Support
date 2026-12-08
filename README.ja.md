@@ -4,7 +4,7 @@ MCP4Unreal の公式公開サポートリポジトリです。
 
 **言語：** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-サポート対象：Windows x64 上の Unreal Engine 5.8 向け MCP4Unreal 1.0.0、エディタのみ。他のエンジンバージョン、他のプラットフォーム、パッケージ化されたゲームはサポート対象外です。
+サポート対象：Windows x64 上の Unreal Engine 5.8 向け MCP4Unreal 1.0.1、エディタのみ。他のエンジンバージョン、他のプラットフォーム、パッケージ化されたゲームはサポート対象外です。
 
 ## ドキュメント
 
@@ -14,7 +14,7 @@ MCP4Unreal の公式公開サポートリポジトリです。
 - `QUICK_START.md`：最初の呼び出し：ヘルスチェック、ツールとアクターの一覧表示、変更のプレビュー、デモワークフローの実行。
 - `CLIENT_SETUP.md`：Streamable HTTP または STDIO での MCP クライアントの接続、認証トークン、クライアントのテンプレート、確認方法、よくある接続失敗。
 - `COMPATIBILITY.md`：サポート対象のエンジンとプラットフォーム、対象となるトランスポートとクライアント、オプションモジュールに関する注記。
-- `LIMITATIONS.md`：1.0.0 リリースが対象としない範囲と、各ツール領域の範囲。
+- `LIMITATIONS.md`：1.0.1 リリースが対象としない範囲と、各ツール領域の範囲。
 - `SECURITY.md`：プラグインのセキュリティガイド：認証トークン、ループバックのみの既定値、レート制限、Python の実行、確認ゲート、サポートレポートのプライバシー。
 - `TROUBLESHOOTING.md`：よくある症状と原因・対処、およびサポートバンドルのエクスポート方法。
 - `EXAMPLES.md`：プラグインに付属するツールを使った実例。
@@ -38,7 +38,7 @@ Unreal Editor では、**Open GitHub Issue** アクション（Editor Preference
 - ツールの応答に含まれるエラーコードとメッセージ、および送信したリクエストのパラメーター(事前にトークン、非公開のパス、非公開の名前を削除してください)。
 - 応答に `truncated` または拒否が含まれていたかどうか。
 - 必要な場合のみ、機密情報を除いた短いログ。
-- 任意：サニタイズ済みのローカルサポートバンドル。MCP クライアントで `diagnostics.preview_support_bundle` を実行して結果を確認し、その後 `diagnostics.export_support_bundle` を実行してください。zip はプロジェクトの `Saved/MCP4Unreal/SupportBundles` に書き出されます。確認済みのバンドルを添付する場合は、その `bundle_id` を記載してください。
+- 任意：サニタイズ済みのローカルサポートバンドル。MCP クライアントで `diagnostics.preview_support_bundle` を実行して結果を確認し、その後 `diagnostics.export_support_bundle {"confirm_mutation": true}` を実行してください。zip はプロジェクトの `Saved/MCP4Unreal/SupportBundles` に書き出されます。確認済みのバンドルを添付する場合は、その `bundle_id` を記載してください。
 
 ## データの保護
 

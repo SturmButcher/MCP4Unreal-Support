@@ -4,7 +4,7 @@ Este é o repositório público oficial de suporte do MCP4Unreal.
 
 **Idiomas:** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-Suporte oferecido: MCP4Unreal 1.0.0 para Unreal Engine 5.8 em Windows x64, somente editor. Outras versões do motor, outras plataformas e jogos empacotados não são suportados.
+Suporte oferecido: MCP4Unreal 1.0.1 para Unreal Engine 5.8 em Windows x64, somente editor. Outras versões do motor, outras plataformas e jogos empacotados não são suportados.
 
 ## Documentação
 
@@ -14,7 +14,7 @@ Este repositório não hospeda os guias. A documentação vem dentro do plugin, 
 - `QUICK_START.md`: suas primeiras chamadas: uma verificação de integridade, listar ferramentas e atores, visualizar uma alteração e executar um fluxo de demonstração.
 - `CLIENT_SETUP.md`: como conectar um cliente MCP por Streamable HTTP ou STDIO, o token de autenticação, modelos de clientes, verificação e falhas de conexão comuns.
 - `COMPATIBILITY.md`: o motor e a plataforma suportados, os transportes e clientes cobertos e observações sobre módulos opcionais.
-- `LIMITATIONS.md`: o que a versão 1.0.0 não cobre e o escopo de cada área de ferramentas.
+- `LIMITATIONS.md`: o que a versão 1.0.1 não cobre e o escopo de cada área de ferramentas.
 - `SECURITY.md`: o guia de segurança do plugin: o token de autenticação, o padrão somente loopback, limites de taxa, execução de Python, etapas de confirmação e privacidade dos relatórios de suporte.
 - `TROUBLESHOOTING.md`: sintomas comuns com causas e soluções, e como exportar um pacote de suporte.
 - `EXAMPLES.md`: exemplos completos que usam as ferramentas incluídas no plugin.
@@ -38,7 +38,7 @@ No Unreal Editor, a ação **Abrir chamado no GitHub** (nas Preferências do edi
 - O código e a mensagem de erro da resposta da ferramenta, e os parâmetros da solicitação enviada (remova antes tokens, caminhos privados e nomes privados).
 - Se a resposta trouxe `truncated` ou uma recusa.
 - Somente quando for relevante, um trecho curto do log, com dados sensíveis removidos.
-- Opcional: um pacote de suporte local sanitizado. No seu cliente MCP, execute `diagnostics.preview_support_bundle` e revise o resultado; depois execute `diagnostics.export_support_bundle`. O zip é gravado em `Saved/MCP4Unreal/SupportBundles`, dentro do seu projeto. Se você anexar um pacote revisado, informe o `bundle_id` dele.
+- Opcional: um pacote de suporte local sanitizado. No seu cliente MCP, execute `diagnostics.preview_support_bundle` e revise o resultado; depois execute `diagnostics.export_support_bundle {"confirm_mutation": true}`. O zip é gravado em `Saved/MCP4Unreal/SupportBundles`, dentro do seu projeto. Se você anexar um pacote revisado, informe o `bundle_id` dele.
 
 ## Proteja seus dados
 

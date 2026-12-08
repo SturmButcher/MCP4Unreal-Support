@@ -4,7 +4,7 @@ MCP4Unreal의 공식 공개 지원 저장소입니다.
 
 **언어:** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-지원 범위: Windows x64의 Unreal Engine 5.8용 MCP4Unreal 1.0.0, 에디터 전용입니다. 다른 엔진 버전, 다른 플랫폼, 패키징된 게임은 지원하지 않습니다.
+지원 범위: Windows x64의 Unreal Engine 5.8용 MCP4Unreal 1.0.1, 에디터 전용입니다. 다른 엔진 버전, 다른 플랫폼, 패키징된 게임은 지원하지 않습니다.
 
 ## 문서
 
@@ -14,7 +14,7 @@ MCP4Unreal의 공식 공개 지원 저장소입니다.
 - `QUICK_START.md`: 첫 호출: 상태 확인, 도구와 액터 목록 조회, 변경 사항 미리 보기, 데모 워크플로 실행.
 - `CLIENT_SETUP.md`: Streamable HTTP 또는 STDIO로 MCP 클라이언트 연결, 인증 토큰, 클라이언트 템플릿, 확인 방법, 흔한 연결 실패.
 - `COMPATIBILITY.md`: 지원되는 엔진과 플랫폼, 다루는 전송 방식과 클라이언트, 선택 모듈에 관한 참고 사항.
-- `LIMITATIONS.md`: 1.0.0 릴리스가 다루지 않는 범위와 각 도구 영역의 범위.
+- `LIMITATIONS.md`: 1.0.1 릴리스가 다루지 않는 범위와 각 도구 영역의 범위.
 - `SECURITY.md`: 플러그인의 보안 가이드: 인증 토큰, 루프백 전용 기본값, 속도 제한, Python 실행, 확인 단계, 지원 보고서의 개인정보 보호.
 - `TROUBLESHOOTING.md`: 흔한 증상별 원인과 해결 방법, 지원 번들을 내보내는 방법.
 - `EXAMPLES.md`: 플러그인과 함께 제공되는 도구를 사용하는 실습 예제.
@@ -38,7 +38,7 @@ Unreal Editor에서 **Open GitHub Issue** 작업(Editor Preferences의 MCP4Unrea
 - 도구 응답의 오류 코드와 메시지, 그리고 보낸 요청 매개변수(먼저 토큰, 비공개 경로, 비공개 이름을 제거하세요).
 - 응답에 `truncated` 또는 거부가 포함되었는지 여부.
 - 필요한 경우에만 민감한 정보를 제거한 짧은 로그.
-- 선택 사항: 정리된 로컬 지원 번들. MCP 클라이언트에서 `diagnostics.preview_support_bundle`을 실행해 결과를 검토한 다음 `diagnostics.export_support_bundle`을 실행하세요. zip은 프로젝트의 `Saved/MCP4Unreal/SupportBundles`에 저장됩니다. 검토한 번들을 첨부한다면 그 `bundle_id`를 적어 주세요.
+- 선택 사항: 정리된 로컬 지원 번들. MCP 클라이언트에서 `diagnostics.preview_support_bundle`을 실행해 결과를 검토한 다음 `diagnostics.export_support_bundle {"confirm_mutation": true}`를 실행하세요. zip은 프로젝트의 `Saved/MCP4Unreal/SupportBundles`에 저장됩니다. 검토한 번들을 첨부한다면 그 `bundle_id`를 적어 주세요.
 
 ## 데이터 보호
 

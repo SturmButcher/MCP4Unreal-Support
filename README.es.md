@@ -4,7 +4,7 @@ Este es el repositorio público oficial de soporte para MCP4Unreal.
 
 **Idiomas:** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-Compatibilidad: MCP4Unreal 1.0.0 para Unreal Engine 5.8 en Windows x64, solo editor. Otras versiones del motor, otras plataformas y los juegos empaquetados no son compatibles.
+Compatibilidad: MCP4Unreal 1.0.1 para Unreal Engine 5.8 en Windows x64, solo editor. Otras versiones del motor, otras plataformas y los juegos empaquetados no son compatibles.
 
 ## Documentación
 
@@ -14,7 +14,7 @@ Este repositorio no aloja las guías. La documentación viene dentro del plugin,
 - `QUICK_START.md`: tus primeras llamadas: una comprobación de estado, listar herramientas y actores, previsualizar un cambio y ejecutar un flujo de demostración.
 - `CLIENT_SETUP.md`: cómo conectar un cliente MCP por Streamable HTTP o STDIO, el token de autenticación, plantillas de clientes, verificación y fallos de conexión habituales.
 - `COMPATIBILITY.md`: el motor y la plataforma compatibles, los transportes y clientes cubiertos, y notas sobre los módulos opcionales.
-- `LIMITATIONS.md`: lo que la versión 1.0.0 no cubre y el alcance de cada área de herramientas.
+- `LIMITATIONS.md`: lo que la versión 1.0.1 no cubre y el alcance de cada área de herramientas.
 - `SECURITY.md`: la guía de seguridad del plugin: el token de autenticación, el valor predeterminado solo loopback, los límites de tasa, la ejecución de Python, los controles de confirmación y la privacidad de los informes de soporte.
 - `TROUBLESHOOTING.md`: síntomas habituales con sus causas y soluciones, y cómo exportar un paquete de soporte.
 - `EXAMPLES.md`: ejemplos completos que usan las herramientas incluidas en el plugin.
@@ -38,7 +38,7 @@ En Unreal Editor, la acción **Abrir incidencia en GitHub** (en Preferencias del
 - El código y el mensaje de error de la respuesta de la herramienta, y los parámetros de la solicitud que enviaste (quita antes los tokens, las rutas privadas y los nombres privados).
 - Si la respuesta incluía `truncated` o un rechazo.
 - Un extracto breve del registro, con los datos sensibles omitidos, solo cuando sea relevante.
-- Opcional: un paquete de soporte local saneado. En tu cliente MCP, ejecuta `diagnostics.preview_support_bundle` y revisa el resultado; después ejecuta `diagnostics.export_support_bundle`. El archivo ZIP se escribe en `Saved/MCP4Unreal/SupportBundles`, dentro de tu proyecto. Si adjuntas un paquete revisado, indica su `bundle_id`.
+- Opcional: un paquete de soporte local saneado. En tu cliente MCP, ejecuta `diagnostics.preview_support_bundle` y revisa el resultado; después ejecuta `diagnostics.export_support_bundle {"confirm_mutation": true}`. El archivo ZIP se escribe en `Saved/MCP4Unreal/SupportBundles`, dentro de tu proyecto. Si adjuntas un paquete revisado, indica su `bundle_id`.
 
 ## Protege tus datos
 

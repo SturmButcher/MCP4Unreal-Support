@@ -4,7 +4,7 @@
 
 **语言：** [English](README.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [简体中文](README.zh-Hans.md)
 
-支持范围：适用于 Windows x64 上 Unreal Engine 5.8 的 MCP4Unreal 1.0.0，仅限编辑器。其他引擎版本、其他平台和打包后的游戏不受支持。
+支持范围：适用于 Windows x64 上 Unreal Engine 5.8 的 MCP4Unreal 1.0.1，仅限编辑器。其他引擎版本、其他平台和打包后的游戏不受支持。
 
 ## 文档
 
@@ -14,7 +14,7 @@
 - `QUICK_START.md`：最初的几次调用：健康检查、列出工具和 Actor、预览更改、运行演示工作流。
 - `CLIENT_SETUP.md`：通过 Streamable HTTP 或 STDIO 连接 MCP 客户端、身份验证令牌、客户端模板、验证方法和常见连接故障。
 - `COMPATIBILITY.md`：受支持的引擎和平台、已覆盖的传输方式和客户端，以及可选模块的说明。
-- `LIMITATIONS.md`：1.0.0 版本不涵盖的内容，以及每个工具领域的范围。
+- `LIMITATIONS.md`：1.0.1 版本不涵盖的内容，以及每个工具领域的范围。
 - `SECURITY.md`：插件的安全指南：身份验证令牌、默认仅限环回、速率限制、Python 执行、确认闸门和支持报告的隐私。
 - `TROUBLESHOOTING.md`：常见症状及其原因和解决办法，以及如何导出支持包。
 - `EXAMPLES.md`：使用插件随附工具的完整示例。
@@ -38,7 +38,7 @@
 - 工具响应中的错误代码和消息,以及你发送的请求参数(请先删除令牌、私有路径和私有名称)。
 - 响应中是否带有 `truncated` 或拒绝。
 - 仅在必要时附上已删除敏感信息的简短日志片段。
-- 可选：经过清理的本地支持包。在您的 MCP 客户端中运行 `diagnostics.preview_support_bundle` 并检查结果，然后运行 `diagnostics.export_support_bundle`。zip 文件会写入项目中的 `Saved/MCP4Unreal/SupportBundles`。如果您附上已审查的支持包，请给出其 `bundle_id`。
+- 可选：经过清理的本地支持包。在您的 MCP 客户端中运行 `diagnostics.preview_support_bundle` 并检查结果，然后运行 `diagnostics.export_support_bundle {"confirm_mutation": true}`。zip 文件会写入项目中的 `Saved/MCP4Unreal/SupportBundles`。如果您附上已审查的支持包，请给出其 `bundle_id`。
 
 ## 保护数据
 
